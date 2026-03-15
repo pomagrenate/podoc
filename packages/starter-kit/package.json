@@ -1,0 +1,68 @@
+{
+  "name": "@tiptap/starter-kit",
+  "description": "starter kit for tiptap",
+  "version": "3.20.1",
+  "homepage": "https://tiptap.dev",
+  "keywords": [
+    "tiptap",
+    "tiptap starter kit"
+  ],
+  "license": "MIT",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/ueberdosis"
+  },
+  "exports": {
+    ".": {
+      "types": {
+        "import": "./dist/index.d.ts",
+        "require": "./dist/index.d.cts"
+      },
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "src",
+    "dist"
+  ],
+  "dependencies": {
+    "@tiptap/core": "*",
+    "@tiptap/extension-blockquote": "*",
+    "@tiptap/extension-bold": "*",
+    "@tiptap/extension-bullet-list": "*",
+    "@tiptap/extension-code": "*",
+    "@tiptap/extension-code-block": "*",
+    "@tiptap/extension-document": "*",
+    "@tiptap/extension-dropcursor": "*",
+    "@tiptap/extension-gapcursor": "*",
+    "@tiptap/extension-hard-break": "*",
+    "@tiptap/extension-heading": "*",
+    "@tiptap/extension-horizontal-rule": "*",
+    "@tiptap/extension-italic": "*",
+    "@tiptap/extension-link": "*",
+    "@tiptap/extension-list": "*",
+    "@tiptap/extension-list-item": "*",
+    "@tiptap/extension-list-keymap": "*",
+    "@tiptap/extension-ordered-list": "*",
+    "@tiptap/extension-paragraph": "*",
+    "@tiptap/extension-strike": "*",
+    "@tiptap/extension-text": "*",
+    "@tiptap/extension-underline": "*",
+    "@tiptap/extensions": "*",
+    "@tiptap/pm": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ueberdosis/tiptap",
+    "directory": "packages/starter-kit"
+  },
+  "scripts": {
+    "build": "tsup",
+    "lint": "prettier ./src/ --check && eslint --cache --quiet --no-error-on-unmatched-pattern ./src/"
+  }
+}
