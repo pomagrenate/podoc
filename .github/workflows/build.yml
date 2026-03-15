@@ -38,7 +38,7 @@ jobs:
           cache: 'yarn'
 
       - name: Load turbo cache
-        uses: actions/cache@v5.0.2
+        uses: actions/cache@v5.0.3
         id: turbo-cache
         with:
           path: |
@@ -129,7 +129,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Load build cache
-        uses: actions/cache@v5.0.2
+        uses: actions/cache@v5.0.3
         id: cache
         with:
           path: |
