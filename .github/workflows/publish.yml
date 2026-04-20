@@ -41,7 +41,7 @@ jobs:
         run: npm install -g npm@11.6.2
 
       - name: Load turbo cache
-        uses: actions/cache@v5.0.2
+        uses: actions/cache@v5.0.5
         id: turbo-cache
         with:
           path: |
